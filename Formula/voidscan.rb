@@ -1,8 +1,8 @@
 class Voidscan < Formula
   desc "Futuristic macOS storage scanner for the terminal"
   homepage "https://github.com/DeeAjith/voidscan"
-  url "https://github.com/DeeAjith/voidscan/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "079513794484397b3261740ffc5d38a1661b9d69b9ca32967fb8a4c967cab08d"
+  url "https://github.com/DeeAjith/voidscan/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "b7ff24c4d166aaebedebfe5ea2f77606680962bf780c72fc5fbc56a3fef04eea"
   license "MIT"
 
   depends_on :macos
